@@ -1,0 +1,32 @@
+{
+  "n_train": 1078,
+  "n_valid": 359,
+  "n_test": 360,
+  "split_seed": 2022,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "rates": [
+    0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "methods": [
+    "CE",
+    "L2",
+    "Dropout",
+    "Smooth"
+  ],
+  "epochs": 50,
+  "batch": 64,
+  "lr": 0.001,
+  "parameters": 4810,
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "pandas": "3.0.3",
+  "sklearn": "1.9.0",
+  "seconds": 11.940897000255063
+}
